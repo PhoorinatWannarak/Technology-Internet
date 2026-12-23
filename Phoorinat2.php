@@ -16,4 +16,17 @@ if ($age >= 19) {
 } else {
     echo "/ I don't like to play games";
 }
+switch ($age) {
+    case 17:
+        echo " / I am not study at University";
+        break;
+    case 19:
+        echo " / I am study at University";
+        break;
+    case 5:
+    	echo " / I am study at child school ";
+        break;
+    default:
+        echo "/ I am not 19 or 20 years old";
+}
 ?>
